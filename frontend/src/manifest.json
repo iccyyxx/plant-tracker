@@ -1,0 +1,18 @@
+{
+  "name": "植物生长轨迹",
+  "appid": "wxd616c5a4db1f4b57",
+  "description": "个人植物养护与扦插记录",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "wxd616c5a4db1f4b57",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}
